@@ -1,0 +1,7 @@
+Ouvre ton projet dans IntelliJ IDEA ou Eclipse.
+
+Vérifie que ton projet contient notamment :
+- src/main/java
+- src/main/resources
+- pom.xml (si Maven)
+- src/test/java
